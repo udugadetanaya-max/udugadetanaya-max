@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Tanaya</h1>
 
-<h3 align="center">Computer Engineering Student | Developer | Tech Explorer</h3>
+<h3 align="center">Computer Engineering Student </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+Projects;Learning+New+Technologies;Turning+Ideas+into+Code" />
@@ -13,7 +13,7 @@
 
 - 🎓 Computer Engineering Student
 - 💻 Interested in Software Development
-- 🌱 Currently learning MERN Stack and DSA
+- 🌱 Currently learning MERN Stack 
 - 🚀 Love building projects and exploring new technologies
 - 🤖 Interested in AI and Full-Stack Development
 
@@ -30,7 +30,7 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=udugadetanaya-max&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
 </p>
 
