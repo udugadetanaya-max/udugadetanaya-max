@@ -25,40 +25,27 @@
   <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,express,mongodb,androidstudio,git,github,vscode" />
 </p>
 
----
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=udugadetanaya-max&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ### 🚀 My Projects
 
-- 🏋️ [My Fitness AI](YOUR_REPOSITORY_LINK) – AI-powered fitness and wellness platform.
-- 📱 [QR Guardian](YOUR_REPOSITORY_LINK) – Android QR scanner with security features.
-- 💰 [Fiscora](YOUR_REPOSITORY_LINK) – Financial transaction auditing dashboard.
+- 🏋️ [My Fitness AI](https://github.com/udugadetanaya-max/My-Fitness-AI) – AI-powered fitness and wellness platform.
+- 📱 [QR Guardian](https://github.com/udugadetanaya-max/QRGuardian) – Android QR scanner with security features.
+
 
 ---
 
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/tanaya-udugade-700447344/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/udugadetanaya-max">
     <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<h3 align="center">✨ Code | Learn | Build | Repeat ✨</h3>
+
